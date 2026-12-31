@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Happy New Year, Ali ❤️</title>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <canvas id="canvas"></canvas>
+
+  <div id="heart-scene" onclick="startCelebration()">
+    <div class="heart-wrapper">
+      <svg class="heart-svg" viewBox="0 0 32 29.6">
+        <defs>
+          <linearGradient id="heartGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" style="stop-color:#ff6b8b;stop-opacity:1" />
+            <stop offset="50%" style="stop-color:#ff1e56;stop-opacity:1" />
+            <stop offset="100%" style="stop-color:#b5003b;stop-opacity:1" />
+          </linearGradient>
+        </defs>
+        <path fill="url(#heartGrad)" d="M23.6,0c-3.4,0-6.3,2.7-7.6,5.6C14.7,2.7,11.8,0,8.4,0C3.8,0,0,3.8,0,8.4c0,9.4,9.5,11.9,16,21.2
+        c6.1-9.3,16-12.1,16-21.2C32,3.8,28.2,0,23.6,0z"/>
+      </svg>
+      <span class="click-text">Click me</span>
+    </div>
+    <p class="hint-text">A little surprise for you</p>
+  </div>
+
+  <div id="letter-container">
+    <div class="letter-header">
+      <span class="year-badge">✦ Hello 2027 ✦</span>
+      <h1 class="letter-title">
+        <span class="title-text">Happy New Year, my love!</span>
+        <span class="title-heart">❤️</span>
+      </h1>
+    </div>
+
+    <div class="letter-body">
+      <p>
+        As we go into another year I just wanted to take a moment to say a massive thank you. It's been such a privilege to have you in my life and I am so very grateful to you. I also just want to say sorry for all the times that I wasn't there for you, the times I was too busy, the times I was distracted, the times I just simply couldn't give you the attention and love that you so very much deserve. There have been times when you've needed me and I wasn't there in the way that I should have been. I'm so sorry about that.
+      </p>
+      <p>
+        Thanks very much for your patience with me, for your understanding of me and above all for staying with me through the times when I wasn't really up to much. I'm not always the ideal partner but I never take your love or your efforts in any way. Having you in my life I'll always be grateful for.
+      </p>
+      <p>
+        As we go into this new year I just hope we keep on growing together, get to know each other better, create more beautiful memories and get through whatever comes our way. I promise to keep on learning, keep on improving and will be the person who can give you the love, time and attention you deserve.
+      </p>
+      <p>
+        Thanks for sticking by my side, you're absolutely the best thing that's ever happened to me. Here's to another year of us, more laughs, more memories and loads more reasons to love each other.
+      </p>
+    </div>
+
+    <div class="letter-signature">
+      I love you so much, Ali.<br>
+      Happy New Year! ❤️🥂
+    </div>
+
+    <button class="replay-btn" onclick="closeLetter()">
+      Close Letter
+    </button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
